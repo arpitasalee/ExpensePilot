@@ -1,0 +1,19 @@
+date,category,subcategory,amount,payment_method,merchant,location,description
+2026-01-05,Food,Groceries,1200,UPI,BigBasket,Chennai,Groceries
+2026-01-10,Transport,Cab,300,UPI,Uber,Chennai,Office commute
+2026-01-15,Shopping,Clothing,4500,Credit Card,Myntra,Online,Shopping
+2026-01-20,Bills,Electricity,2800,Net Banking,TNEB,Chennai,Bill
+2026-02-03,Food,Restaurant,900,Debit Card,Dominos,Chennai,Dinner
+2026-02-08,Entertainment,Movies,500,UPI,PVR,Chennai,Movie
+2026-02-12,Shopping,Electronics,15000,Credit Card,Amazon,Online,Gadget
+2026-02-18,Health,Doctor,1200,UPI,Apollo,Chennai,Checkup
+2026-02-25,Bills,Internet,1000,UPI,Airtel,Chennai,Broadband
+2026-03-01,Food,Groceries,850,UPI,BigBasket,Chennai,Groceries
+2026-03-02,Transport,Cab,220,UPI,Uber,Chennai,Travel
+2026-03-03,Shopping,Electronics,25000,Credit Card,Amazon,Online,Headphones
+2026-03-04,Bills,Electricity,3200,Net Banking,TNEB,Chennai,Bill
+2026-03-05,Entertainment,Movies,400,UPI,PVR,Chennai,Movie
+2026-03-06,Food,Restaurant,950,Debit Card,Dominos,Chennai,Dinner
+2026-03-10,Bills,Internet,999,UPI,Airtel,Chennai,Broadband
+2026-03-14,Investment,Stocks,5000,Net Banking,Zerodha,Online,Investment
+2026-03-20,Entertainment,Games,1200,UPI,Steam,Online,Game
